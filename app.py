@@ -8,4 +8,3 @@ def greet(name):
 if __name__ == "__main__":
     user = "World"
     print(greet(user))
-# small comment for amend practice
