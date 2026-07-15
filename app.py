@@ -2,7 +2,7 @@ from datetime import datetime
 
 
 def greet(name):
-    return f"Hello, {name}! The current time is {datetime.now()}"
+    return f"Greetings, {name}! Timestamp: {datetime.now()}"
 
 
 if __name__ == "__main__":
